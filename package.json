@@ -1,0 +1,35 @@
+{
+  "name": "estado-de-sitio-ai-skill",
+  "version": "1.0.0",
+  "description": "One-pass, read-only website health check for AI agents: HTTP, TLS, headers, SEO, console, CWV, a11y, links, responsive, stack.",
+  "keywords": [
+    "estado-de-sitio",
+    "website-audit",
+    "site-health-check",
+    "ai-agent-skill",
+    "agent-skills",
+    "claude-code",
+    "opencode",
+    "codex",
+    "cursor",
+    "seo",
+    "accessibility",
+    "core-web-vitals",
+    "skills-sh"
+  ],
+  "author": "facucorona",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/facucorona/estado-de-sitio-AI-skill.git"
+  },
+  "homepage": "https://github.com/facucorona/estado-de-sitio-AI-skill",
+  "bugs": {
+    "url": "https://github.com/facucorona/estado-de-sitio-AI-skill/issues"
+  },
+  "files": [
+    "skills",
+    "README.md",
+    "LICENSE"
+  ]
+}
