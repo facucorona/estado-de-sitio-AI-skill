@@ -1,6 +1,6 @@
 {
   "name": "estado-de-sitio-ai-skill",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "One-pass, read-only website health check for AI agents: HTTP, TLS, headers, SEO, console, CWV, a11y, links, responsive, stack.",
   "keywords": [
     "estado-de-sitio",
